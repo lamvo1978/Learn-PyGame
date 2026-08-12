@@ -2,9 +2,11 @@
 
 Giáo án **Pygame** để bố/mẹ dạy cùng con (khoảng 11 tuổi), vừa chơi vừa học.
 
+**Môi trường:** MacBook Intel (macOS)
+
 ## Bắt đầu nhanh
 
-1. Đọc [`00-cai-dat/HUONG-DAN.md`](00-cai-dat/HUONG-DAN.md) — cài Python, Pygame, Thonny
+1. Đọc [`00-cai-dat/HUONG-DAN.md`](00-cai-dat/HUONG-DAN.md) — cài Python, Pygame, Thonny trên MacBook
 2. Chạy `00-cai-dat/kiem_tra.py` để kiểm tra máy
 3. Học lần lượt `buoi-01` → `buoi-08` (mỗi buổi có `HUONG-DAN.md` + `game.py`)
 4. Tip dạy kèm: [`ME-VA-BO.md`](ME-VA-BO.md)
@@ -26,10 +28,12 @@ Game xuyên suốt: **Sao Rơi**.
 
 ## Chạy một buổi
 
+Trên MacBook, mở **Terminal** rồi chạy:
+
 ```bash
-pip install pygame
+python3 -m pip install pygame
 cd buoi-01
-python game.py
+python3 game.py
 ```
 
 Điều khiển: phím mũi tên (các buổi sau thêm SPACE).
